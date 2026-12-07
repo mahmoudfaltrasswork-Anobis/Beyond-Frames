@@ -38,4 +38,5 @@ Ihab Obaid
 
 ## Project Files
 - Final film + teaser (Google Drive): https://drive.google.com/drive/folders/1EXFUsd9Tnx0STIFdW9pODDmlsClrKZWY
+- Final film (Google Drive): https://drive.google.com/file/d/1CxjW1xrDP2tpHYkviDPfRSDgqjpkQ8PP/view?usp=drive_link
 - 01_Story_and_Script, 02_Storyboard, 03_Character_Sheets_and_Keyframes, 04_Infographic (folders in this repo)
